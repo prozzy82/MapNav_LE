@@ -1,0 +1,16 @@
+MIDlet-1: MapNav-LE,/icon.png,app.MapMidlet
+MIDlet-Name: MapNav-LE
+MIDlet-Icon: /icon.png
+MIDlet-Vendor: Community
+MIDlet-Version: 4.8.20
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
+MIDlet-Description: MapNav Light Edition - Netradar/Flickr/Sport/GT removed, email share added
+MIDlet-Info-URL: http://mapnav.spb.ru
+MIDlet-Permissions: javax.microedition.io.Connector.sms, javax.wireless.messaging.sms.send
+MIDlet-Permissions-Opt: javax.microedition.io.Connector.bluetooth.client, javax.microedition.io.Connector.file.read, javax.microedition.io.Connector.file.write, javax.microedition.io.Connector.mms, javax.wireless.messaging.mms.send, javax.microedition.io.Connector.socket, javax.microedition.location.Location, javax.microedition.media.control.VideoControl.getSnapshot, javax.microedition.media.control.RecordControl, javax.microedition.io.Connector.datagram
+Nokia-MIDlet-No-Exit: true
+SEMC-StandbyApplication: Y
+SMS-Port: 24789
+MIDlet-Jar-URL: mapnav-le-4.8.20.jar
+MIDlet-Jar-Size: 567124
